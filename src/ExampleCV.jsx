@@ -1,7 +1,5 @@
 import React from "react";
 
-import Lebenslauf from "./CV";
-import PDFContainer from "./components/PDFContainer";
 import SectionTitle from "./components/SectionTitle";
 import { HalfSection, Row, Column } from "./components/Section";
 import Name from "./components/Name";
