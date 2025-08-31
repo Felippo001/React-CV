@@ -1,0 +1,17 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: white;
+  color: #1f2937; /* gray-800 */
+}
+
+@page {
+  size: A4;
+  margin: 2cm 2cm 2cm 2cm; /* top right bottom left */
+}
+
+
