@@ -195,7 +195,7 @@ export default function ExampleCV() {
               <MdKeyboardDoubleArrowDown />
             </Row>
           </SectionTitle>
-
+                  <br/>
           <SectionTitle>Projekte</SectionTitle>
           <Column>
             <Project
